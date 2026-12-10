@@ -1,6 +1,6 @@
 cask "tessera" do
-  version "0.34.1"
-  sha256 "91a0100ef5558b6e1c9f7e9c07d1666eae45b0ccbaef081afafcff99a948fcbd"
+  version "0.34.2"
+  sha256 "3d5e95c872273585996effa8b7b38b4a041df1a256c103523615733fc0808448"
 
   url "https://github.com/tedyno/Tessera/releases/download/v#{version}/Tessera-#{version}.dmg"
   name "Tessera"
